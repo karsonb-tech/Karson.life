@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../new project"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "karson life"
+	}
+}

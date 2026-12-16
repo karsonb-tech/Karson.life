@@ -1,0 +1,36 @@
+:root {
+    --basictheme1: #041736;
+    --basictheme2: #032761;
+    --basictheme3: #00e5ff;
+    --fontcolor: #39FF14;
+}
+body {
+    margin: 0;
+    background-color: var(--basictheme1);
+    text-align: center;
+}
+#buttons-positioning {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    right: 5px;
+    width: fit-content;
+    top: 5px
+}
+.account-buttons {
+    background: linear-gradient(5deg, var(--basictheme1), var(--basictheme3));
+    color: var(--fontcolor);
+    width: 10vw;
+    border: solid
+}
+#side-bar {
+    min-width: 15vw;
+    height: 85vh;
+    border: solid;
+    background-color: var(--basictheme2);
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+}
