@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+    <form id="form">
+      <input id="username" type="text" placeholder="Enter your username">
+      <input id="password" type="password" placeholder="Enter your password">
+      <input type="submit" value="Log in">
+    </form>
+    <p id="status"></p>
+
+    <script>
+      const form = document.getElementById("form");
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        const username = document.getElementById("username").value.trim();
+        const password = document.getElementById("password").value.trim();
+
+        const res = await fetch('/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username, password })
+        });
+        
+
+        const data = await res.json();
+        document.getElementById("status").textContent =
+          res.ok ? 'Welcome, ' + data.username : data.error;
+      });
+    </script>
+  </body>
+</html>
